@@ -1,0 +1,10 @@
+Zvuki.exe
+words.json
+sd/*.gguf
+sd/*.safetensors
+sd/*.ckpt
+sd/*.bin
+sd/*.zip
+sd/*.exe
+sd/*.dll
+sd/models/
